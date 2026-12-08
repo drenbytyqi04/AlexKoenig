@@ -3,7 +3,7 @@ export const site = {
   name: "Alex F. Koenig",
   description:
     "Alex F. Koenig (1978) is a curator based between Glasgow & New Mexico, focusing on the politics of representation and the role of voice and music in contemporary art.",
-  email: "hello@example.com", // ku shkojne mesazhet e formes se kontaktit
+  email: "alexfischelkoenig@gmail.com", // ku shkojne mesazhet e formes se kontaktit
   instagram: "https://www.instagram.com/",
 
   nav: [
