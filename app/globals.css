@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-serif: var(--font-pt-serif), Georgia, serif;
+  --font-display: var(--font-crimson), Georgia, serif;
+  --color-paper: #ffffff;
+  --color-ink: #000000;
+  --color-field: #f9f9f9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #000;
+  color: #fff;
+}
+
+.prose-link {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  text-decoration-thickness: 1px;
+  transition: opacity 0.2s;
+}
+.prose-link:hover {
+  opacity: 0.55;
+}
