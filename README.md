@@ -19,7 +19,6 @@ All texts, links, email and the portrait live in **`content/site.js`**:
 - `bio` — part 2: smaller text next to the portrait (PT Serif) (`*text*` = italic, `[text](url)` = link)
 - `portrait` — put your photo in `/public` (e.g. `portrait.jpg`) and update `src`, `alt`, `credit`
 - `email` — where contact form messages are sent
-- `instagram` — Instagram link
 
 ## Pages
 

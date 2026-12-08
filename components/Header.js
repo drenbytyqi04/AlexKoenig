@@ -5,7 +5,6 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { site } from "@/content/site";
-import InstagramIcon from "./InstagramIcon";
 
 const ease = [0.22, 1, 0.36, 1];
 
@@ -47,15 +46,6 @@ export default function Header() {
               </Link>
             );
           })}
-          <a
-            href={site.instagram}
-            target="_blank"
-            rel="noreferrer"
-            aria-label="Instagram"
-            className="ml-3 transition-opacity hover:opacity-55"
-          >
-            <InstagramIcon />
-          </a>
         </nav>
 
         <button
@@ -107,18 +97,6 @@ export default function Header() {
                   </Link>
                 </motion.div>
               ))}
-              <motion.a
-                href={site.instagram}
-                target="_blank"
-                rel="noreferrer"
-                aria-label="Instagram"
-                className="mt-4"
-                initial={{ opacity: 0, y: 16 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: 0.08 + site.nav.length * 0.07, duration: 0.5, ease }}
-              >
-                <InstagramIcon className="h-7 w-7" />
-              </motion.a>
             </nav>
           </motion.div>
         )}
