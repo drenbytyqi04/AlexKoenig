@@ -1,4 +1,4 @@
-import { Crimson_Text, PT_Serif } from "next/font/google";
+import { Crimson_Text } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import { site } from "@/content/site";
@@ -6,14 +6,7 @@ import { site } from "@/content/site";
 const crimson = Crimson_Text({
   variable: "--font-crimson",
   subsets: ["latin", "latin-ext"],
-  weight: ["400", "600"],
-  style: ["normal", "italic"],
-});
-
-const ptSerif = PT_Serif({
-  variable: "--font-pt-serif",
-  subsets: ["latin", "latin-ext"],
-  weight: ["400", "700"],
+  weight: ["400", "600", "700"],
   style: ["normal", "italic"],
 });
 
@@ -30,7 +23,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${crimson.variable} ${ptSerif.variable}`}>
+    <html lang="en" className={crimson.variable}>
       <body className="min-h-screen">
         <a
           href="#main"

@@ -1,6 +1,6 @@
 # Alex F. Koenig — Personal Website
 
-A minimal portfolio site built with **Next.js (App Router, JavaScript)**, **React**, **Tailwind CSS** and **Framer Motion**.
+A minimal portfolio site (font: Crimson Text) built with **Next.js (App Router, JavaScript)**, **React**, **Tailwind CSS** and **Framer Motion**.
 
 ## Run locally
 

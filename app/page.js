@@ -24,7 +24,7 @@ export default function Home() {
             <Reveal className="md:sticky md:top-10 md:self-start">
               <Portrait />
             </Reveal>
-            <div className="space-y-[1em] text-[14.27px] leading-[1.5]">
+            <div className="space-y-[1em] text-[16px] leading-[1.45]">
               {site.bio.map((p, i) => (
                 <Reveal key={i} as="p" y={16} delay={Math.min(i * 0.05, 0.2)}>
                   <RichText text={p} />
@@ -59,7 +59,7 @@ function Portrait() {
         />
       </div>
       {site.portrait.credit && (
-        <figcaption className="mt-5 text-[14px] leading-[1.5]">{site.portrait.credit}</figcaption>
+        <figcaption className="mt-5 text-[15px] leading-[1.5]">{site.portrait.credit}</figcaption>
       )}
     </figure>
   );
