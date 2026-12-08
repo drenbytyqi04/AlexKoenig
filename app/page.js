@@ -51,8 +51,9 @@ function Portrait() {
         <Image
           src={site.portrait.src}
           alt={site.portrait.alt}
-          width={1000}
-          height={1500}
+          width={1024}
+          height={1536}
+          sizes="(min-width: 768px) 305px, 88vw"
           priority
           className="h-auto w-full transition-transform duration-[1.2s] ease-out hover:scale-[1.03]"
         />

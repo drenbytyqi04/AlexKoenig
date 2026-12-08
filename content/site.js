@@ -19,9 +19,9 @@ export const site = {
   ],
 
   portrait: {
-    src: "/portrait.svg", // vendos foton tende ne /public dhe ndrysho emrin ketu
+    src: "/portrait.jpg", // per ta nderruar, zevendeso /public/portrait.jpg
     alt: "Portrait of Alex F. Koenig",
-    credit: "Image Credit: Name Surname",
+    credit: "", // p.sh. "Image Credit: Emri Mbiemri" — bosh = nuk shfaqet
   },
 
   // CV / biografia e gjate (opsionale): ekspozita, ligjerata, publikime.
