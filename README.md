@@ -1,4 +1,4 @@
-# Alex Koenig — Personal Website
+# Alex F. Koenig — Personal Website
 
 A minimal portfolio site built with **Next.js (App Router, JavaScript)**, **React**, **Tailwind CSS** and **Framer Motion**.
 
