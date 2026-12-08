@@ -33,7 +33,7 @@ export default function Header() {
           {site.nav.map((item) => {
             const active = pathname === item.href;
             return (
-              <Link key={item.href} href={item.href} className="group relative py-1 text-[17px]">
+              <Link key={item.href} href={item.href} className="group relative py-1 text-base">
                 {item.label}
                 {active ? (
                   <motion.span

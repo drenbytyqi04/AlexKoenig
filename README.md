@@ -1,6 +1,6 @@
 # Alex F. Koenig — Personal Website
 
-A minimal portfolio site (font: Crimson Text) built with **Next.js (App Router, JavaScript)**, **React**, **Tailwind CSS** and **Framer Motion**.
+A minimal portfolio site (fonts: Crimson Text for headings and intro, PT Serif for body text) built with **Next.js (App Router, JavaScript)**, **React**, **Tailwind CSS** and **Framer Motion**.
 
 ## Run locally
 
@@ -15,8 +15,8 @@ Open http://localhost:3000
 
 All texts, links, email and the portrait live in **`content/site.js`**:
 
-- `intro` — the large paragraphs at the top of the home page
-- `bio` — the long biography (`*text*` = italic, `[text](url)` = link)
+- `intro` — part 1: large paragraphs at the top (Crimson Text)
+- `bio` — part 2: smaller text next to the portrait (PT Serif) (`*text*` = italic, `[text](url)` = link)
 - `portrait` — put your photo in `/public` (e.g. `portrait.jpg`) and update `src`, `alt`, `credit`
 - `email` — where contact form messages are sent
 - `instagram` — Instagram link

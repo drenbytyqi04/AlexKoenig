@@ -5,13 +5,13 @@ import { AnimatePresence, motion } from "framer-motion";
 import { site } from "@/content/site";
 
 const field =
-  "w-full border border-black bg-field px-3 py-3 text-[17px] outline-none transition-shadow focus:shadow-[0_0_0_1px_#000]";
+  "w-full border border-black bg-field px-3 py-3 text-base outline-none transition-shadow focus:shadow-[0_0_0_1px_#000]";
 
 function Label({ htmlFor, children, small }) {
   return (
-    <label htmlFor={htmlFor} className={`mb-1.5 block ${small ? "text-[15px]" : "text-[17px]"}`}>
+    <label htmlFor={htmlFor} className={`mb-1.5 block ${small ? "text-[14px]" : "text-base"}`}>
       {children}
-      <span className="ml-2 text-[14px] text-black/60">(required)</span>
+      <span className="ml-2 text-[13px] text-black/60">(required)</span>
     </label>
   );
 }
@@ -44,7 +44,7 @@ export default function ContactForm() {
       ) : (
         <motion.form key="form" onSubmit={onSubmit} exit={{ opacity: 0 }} className="space-y-6">
           <fieldset>
-            <legend className="mb-3 text-[17px]">Name</legend>
+            <legend className="mb-3 text-base">Name</legend>
             <div className="grid gap-4 sm:grid-cols-2 sm:gap-[10px]">
               <div>
                 <Label htmlFor="firstName" small>First Name</Label>
@@ -68,7 +68,7 @@ export default function ContactForm() {
             type="submit"
             whileHover={{ opacity: 0.8 }}
             whileTap={{ scale: 0.97 }}
-            className="bg-black px-8 py-4 text-[17px] text-white"
+            className="bg-black px-8 py-4 text-base text-white"
           >
             Send
           </motion.button>
