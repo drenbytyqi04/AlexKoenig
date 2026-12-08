@@ -16,33 +16,54 @@ function Label({ htmlFor, children, small }) {
   );
 }
 
-// Forma hap programin e emailit me mesazhin te plotesuar.
-// Per dergim direkt nga serveri mund te lidhet me Resend / Formspree me vone.
+// Mesazhet dergohen direkt te emaili ne content/site.js permes FormSubmit (falas, pa llogari).
+// Hera e pare: FormSubmit dergon nje email aktivizimi ne ate adrese — kliko "Activate Form".
 export default function ContactForm() {
-  const [sent, setSent] = useState(false);
+  const [status, setStatus] = useState("idle"); // idle | sending | sent | error
 
-  function onSubmit(e) {
+  async function onSubmit(e) {
     e.preventDefault();
-    const d = new FormData(e.currentTarget);
-    const subject = `Message from ${d.get("firstName")} ${d.get("lastName")}`;
-    const body = `${d.get("message")}\n\n— ${d.get("firstName")} ${d.get("lastName")} (${d.get("email")})`;
-    window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    setSent(true);
+    const form = e.currentTarget;
+    const d = new FormData(form);
+    if (d.get("_honey")) return; // bot
+    setStatus("sending");
+    try {
+      const res = await fetch(`https://formsubmit.co/ajax/${site.email}`, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({
+          _subject: `Website message from ${d.get("firstName")} ${d.get("lastName")}`,
+          _template: "table",
+          _captcha: "false",
+          _replyto: d.get("email"),
+          Name: `${d.get("firstName")} ${d.get("lastName")}`,
+          Email: d.get("email"),
+          Message: d.get("message"),
+        }),
+      });
+      const json = await res.json().catch(() => ({}));
+      if (!res.ok || String(json.success) === "false") throw new Error(json.message);
+      form.reset();
+      setStatus("sent");
+    } catch {
+      setStatus("error");
+    }
   }
 
   return (
     <AnimatePresence mode="wait">
-      {sent ? (
+      {status === "sent" ? (
         <motion.p
           key="thanks"
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           className="text-base"
         >
-          Thank you! Your email app should now open with the message ready to send.
+          Thank you! Your message has been sent.
         </motion.p>
       ) : (
         <motion.form key="form" onSubmit={onSubmit} exit={{ opacity: 0 }} className="space-y-6">
+          <input type="text" name="_honey" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
           <fieldset>
             <legend className="mb-3 text-base">Name</legend>
             <div className="grid gap-4 sm:grid-cols-2 sm:gap-[10px]">
@@ -66,12 +87,19 @@ export default function ContactForm() {
           </div>
           <motion.button
             type="submit"
+            disabled={status === "sending"}
             whileHover={{ opacity: 0.8 }}
             whileTap={{ scale: 0.97 }}
-            className="bg-black px-8 py-4 text-base text-white"
+            className="bg-black px-8 py-4 text-base text-white disabled:opacity-60"
           >
-            Send
+            {status === "sending" ? "Sending…" : "Send"}
           </motion.button>
+          {status === "error" && (
+            <p role="alert" className="text-[14px]">
+              Sorry, the message could not be sent. Please try again or write to{" "}
+              <a href={`mailto:${site.email}`} className="prose-link">{site.email}</a>.
+            </p>
+          )}
         </motion.form>
       )}
     </AnimatePresence>
