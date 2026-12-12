@@ -7,7 +7,7 @@ export default function Home() {
   return (
     <>
       {/* Hapja: paragrafe te medhenj ne qender */}
-      <section className="mx-auto max-w-[1400px] px-[6vw] pb-[12vw] pt-[18vw] md:px-[4vw] md:pb-[9vw] md:pt-[20vw] lg:pt-[18vw]">
+      <section className="mx-auto max-w-[1400px] px-[6vw] pb-[12vw] pt-[10vw] md:px-[4vw] md:pb-[7vw] md:pt-[6vw]">
         <div className="mx-auto max-w-[1000px] space-y-[1.4em] font-display text-[22px] leading-[1.15] tracking-[-0.02em] md:text-[26px]">
           {site.intro.map((p, i) => (
             <Reveal key={i} as="p" delay={i * 0.12}>
