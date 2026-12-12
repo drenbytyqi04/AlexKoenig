@@ -17,7 +17,7 @@ export const site = {
   ],
 
   portrait: {
-    src: "/portrait.jpg", // per ta nderruar, zevendeso /public/portrait.jpg
+    src: "/alex-koenig-portrait.jpg", // per ta nderruar: vendos foton e re ne /public me emer te ri dhe ndryshoje ketu
     alt: "Portrait of Alex F. Koenig",
     credit: "", // p.sh. "Image Credit: Emri Mbiemri" — bosh = nuk shfaqet
   },

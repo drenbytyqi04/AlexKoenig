@@ -17,7 +17,7 @@ All texts, links, email and the portrait live in **`content/site.js`**:
 
 - `intro` — part 1: large paragraphs at the top (Crimson Text)
 - `bio` — part 2: smaller text next to the portrait (PT Serif) (`*text*` = italic, `[text](url)` = link)
-- `portrait` — put your photo in `/public` (e.g. `portrait.jpg`) and update `src`, `alt`, `credit`
+- `portrait` — put your photo in `/public` (e.g. `alex-koenig-portrait.jpg`) and update `src`, `alt`, `credit`
 - `email` — where contact form messages are sent
 
 ## Pages
