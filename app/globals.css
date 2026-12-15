@@ -33,3 +33,9 @@ body {
 .prose-link:hover {
   opacity: 0.55;
 }
+
+/* Heq hapesiren e padukshme mbi rreshtin e pare dhe nen te fundit,
+   qe logoja ne footer te puthitet sakte me shkronjat. */
+.footer-text {
+  text-box: trim-both cap alphabetic;
+}
