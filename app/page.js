@@ -18,7 +18,7 @@ export default function Home() {
       </section>
 
       {/* Biografia: foto majtas, tekst djathtas (ose vetem foto kur s'ka CV) */}
-      <section className="mx-auto max-w-[1400px] px-[6vw] pb-[8vw] md:px-[4vw]">
+      <section className="mx-auto max-w-[1400px] px-[6vw] pb-[4vw] md:px-[4vw]">
         {site.bio.length > 0 ? (
           <div className="grid gap-10 md:grid-cols-[minmax(0,305px)_1fr] md:gap-[34px] lg:grid-cols-[305px_1fr]">
             <Reveal className="md:sticky md:top-10 md:self-start">

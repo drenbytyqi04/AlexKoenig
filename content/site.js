@@ -5,6 +5,10 @@ export const site = {
     "Alex F. Koenig (born 1978) is a curator who lives and works between Glasgow and New Mexico, focusing on the politics of representation and the role of voice and music in contemporary art.",
   email: "alexfischelkoenig@gmail.com", // ku shkojne mesazhet e formes se kontaktit
 
+  // Teksti i te drejtave te autorit ne fund te cdo faqeje
+  copyright:
+    "Unless otherwise specified, all texts, images, and materials presented on this website are protected by copyright and belong to Alex Fischel Koenig or their respective rights holders. No content may be reproduced, distributed, or otherwise used without prior written permission from the relevant rights holder.",
+
   nav: [
     { label: "Home", href: "/" },
     { label: "Contact Me", href: "/contact" },

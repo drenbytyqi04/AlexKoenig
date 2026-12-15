@@ -1,6 +1,7 @@
 import { Crimson_Text, PT_Serif } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 import { site } from "@/content/site";
 
 const crimson = Crimson_Text({
@@ -40,6 +41,7 @@ export default function RootLayout({ children }) {
         </a>
         <Header />
         <main id="main">{children}</main>
+        <Footer />
       </body>
     </html>
   );
